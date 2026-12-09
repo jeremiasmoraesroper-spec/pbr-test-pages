@@ -37,13 +37,13 @@ h2 em,h1 em{font-style:normal;color:var(--red2)}
 .grit-red .lead{color:#fff}
 
 /* topo */
-.top{position:sticky;top:0;z-index:50;background:rgba(8,8,8,.94);backdrop-filter:blur(6px);border-bottom:3px solid var(--red)}
+.top{position:sticky;top:0;z-index:50;background:#000;border-bottom:3px solid var(--red)}
 .top .wrap{display:flex;align-items:center;gap:18px;height:68px}
-.brand{display:flex;align-items:center;gap:14px;text-decoration:none}
-.pbr{height:24px;width:auto;color:#fff}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;flex:none}
+.pbr{height:24px;width:159px;flex:none;color:#fff}
 .x{font:900 12px "Fixture Exp";color:var(--red2)}
-.fc{height:30px;width:auto}
-.top nav{margin-left:auto;display:flex;gap:4px}
+.fc{height:30px;width:auto;flex:none}
+.top nav{margin-left:auto;display:flex;gap:4px;white-space:nowrap}
 .top nav a{font:900 16px "Fixture Cond";text-transform:uppercase;letter-spacing:1.2px;text-decoration:none;padding:9px 12px;color:#ddd}
 .top nav a:hover,.top nav a:focus-visible{background:var(--red);color:#fff;outline:0}
 .top nav a.cta{background:var(--red);color:#fff;transform:skewX(var(--sk));padding:9px 18px;margin-left:8px}.top nav a.cta{white-space:nowrap}
@@ -164,14 +164,15 @@ summary:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 .note{margin-top:22px;font-size:19px;color:#a9a49b;max-width:860px}
 footer{background:#000;border-top:6px solid var(--red);padding:40px 0;font-size:15px;color:#9a958c}
 footer .wrap{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
-footer .pbr{height:30px}footer .fc{height:38px}
+footer .pbr{height:30px;width:198px}footer .fc{height:38px}
 footer p{margin-left:auto;max-width:520px;text-align:right}
 
+@media (max-width:1200px){.top nav a:not(.cta){display:none}}
 @media (max-width:900px){
  body{font-size:21px}
  section{padding:60px 0}
  .top nav a:not(.cta){display:none}
- .top .wrap{height:60px}.pbr{height:19px}.fc{height:24px}
+ .top .wrap{height:60px}.pbr{height:19px;width:126px}.fc{height:24px}
  .hero .grid{grid-template-columns:1fr;min-height:0}
  .hero .txt{padding:44px 20px 40px;order:2}
  .hero .pic{order:1;margin:0;clip-path:polygon(0 0,100% 0,100% 88%,0 100%);height:62vw;max-height:420px}
@@ -185,6 +186,7 @@ footer p{margin-left:auto;max-width:520px;text-align:right}
  footer p{margin:0;text-align:left}
  .duo figure{max-width:440px;margin-inline:auto}
 }
+@media (max-width:520px){.top .wrap{gap:8px}.brand{gap:8px}.pbr{height:15px;width:99px}.fc{height:20px}.top nav a.cta{font-size:13px;letter-spacing:.8px;padding:8px 10px;margin-left:0}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 
