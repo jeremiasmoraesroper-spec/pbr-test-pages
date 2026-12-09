@@ -86,6 +86,17 @@ h1{font-size:clamp(54px,8.2vw,124px)}
 .step.wide figure img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
 figcaption{position:absolute;left:0;bottom:0;background:var(--red);color:#fff;font:900 14px "Fixture Cond";letter-spacing:1.5px;text-transform:uppercase;padding:6px 12px}
 
+/* cartoes com foto */
+.step.pic{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.step.pic figure{position:relative;aspect-ratio:16/11;overflow:hidden}
+.step.pic figure img{width:100%;height:100%;object-fit:cover}
+.step.pic figure:after{content:"";position:absolute;inset:auto 0 0 0;height:8px;background:var(--red)}
+.step.pic .in{padding:24px 26px 28px}
+.step.red{background:var(--red);border-color:var(--red);display:flex;flex-direction:column;justify-content:center}
+.step.red .n{color:#fff}.step.red p{color:#fff}.step.red .tag{border-color:var(--ink)}
+.duo.regra{grid-template-columns:1.15fr .85fr}
+.duo.regra figure{border-color:#fff}
+
 /* foto + texto */
 .duo{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:center}
 .duo figure{position:relative;transform:rotate(-1.2deg);border:6px solid #fff;box-shadow:14px 14px 0 var(--red)}
@@ -276,6 +287,12 @@ footer p{margin-left:auto;max-width:520px;text-align:right}
  h1,h2,h3,h4{text-wrap:balance}
  .bone .duo figure{width:min(78%,300px);align-self:center}
  .bone .duo figure img{aspect-ratio:4/5}
+ .step.pic figure{aspect-ratio:1/1}
+ .step.pic .in{padding:18px 18px 22px}
+ .step.red{padding:26px 18px}
+ .duo.regra{display:flex;flex-direction:column;gap:26px}
+ .duo.regra figure{order:-1;width:calc(100% - 14px)}
+ .duo.regra figure img{aspect-ratio:4/5}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
@@ -328,10 +345,10 @@ footer p{margin-left:auto;max-width:520px;text-align:right}
 <h2>A experiência <em>por dentro</em></h2>
 <p class="lead">Quem acompanha a PBR de longe conhece a arena pelo ângulo da câmera. Em maio de 2027, dá para trocar o sofá pela arquibancada de Glendale, no Arizona.</p>
 <div class="steps">
-<article class="step"><span class="n">01 / A arena</span><h3>Quatro noites de finais.</h3><p>Ingressos para as quatro noites da PBR World Finals, de <b>20 a 23 de maio de 2027</b>, na Desert Diamond Arena.</p><span class="tag">Em qualquer uma das três experiências</span></article>
-<article class="step"><span class="n">02 / A torcida</span><h3>Você não torce sozinho.</h3><p>O grupo brasileiro senta junto nas quatro noites. Todo mundo com a camiseta e o boné do <b>kit da torcida brasileira</b>.</p><span class="tag">Torcer sozinho é uma coisa. Torcer em grupo é outra.</span></article>
-<article class="step"><span class="n">03 / Do embarque à arena</span><h3>Inglês? Não precisa.</h3><p>Em todas as experiências, a equipe FarmConnection é bilíngue e fica com o grupo no destino, com seguro viagem incluso. Quem vai no voo do grupo ainda tem tradutor a bordo, no check-in, na imigração e nas conexões.</p><span class="tag">O cuidado começa no Brasil</span></article>
-<article class="step"><span class="n">04 / Os brasileiros</span><h3>Encontro com os peões brasileiros.</h3><p>Um momento exclusivo com os brasileiros que fazem história na PBR. Também em todas as experiências.</p><span class="tag">Tem Brasil na arena da PBR</span></article>
+<article class="step pic"><figure><img src="assets/final-mundial-2026-arena-2.webp" alt="Montaria em touro na Final Mundial da PBR 2026, em Fort Worth" width="952" height="1270" style="object-position:50% 38%"></figure><div class="in"><span class="n">01 / A arena</span><h3>Quatro noites de finais.</h3><p>Ingressos para as quatro noites da PBR World Finals, de <b>20 a 23 de maio de 2027</b>, na Desert Diamond Arena.</p><span class="tag">Em qualquer uma das três experiências</span></div></article>
+<article class="step pic"><figure><img src="assets/final-mundial-2026-salto.webp" alt="Salto mortal na beira da arena, com a arquibancada cheia, na Final Mundial da PBR 2026" width="952" height="1270" style="object-position:50% 46%"></figure><div class="in"><span class="n">02 / A torcida</span><h3>Você não torce sozinho.</h3><p>O grupo brasileiro senta junto nas quatro noites. Todo mundo com a camiseta e o boné do <b>kit da torcida brasileira</b>.</p><span class="tag">Torcer sozinho é uma coisa. Torcer em grupo é outra.</span></div></article>
+<article class="step red"><span class="n">03 / Do embarque à arena</span><h3>Inglês? Não precisa.</h3><p>Em todas as experiências, a equipe FarmConnection é bilíngue e fica com o grupo no destino, com seguro viagem incluso. Quem vai no voo do grupo ainda tem tradutor a bordo, no check-in, na imigração e nas conexões.</p><span class="tag">O cuidado começa no Brasil</span></article>
+<article class="step pic"><figure><img src="assets/final-mundial-2026-abraco.webp" alt="Abraço entre cowboys na arena da Final Mundial da PBR 2026" width="952" height="1270" style="object-position:50% 22%"></figure><div class="in"><span class="n">04 / Os brasileiros</span><h3>Encontro com os peões brasileiros.</h3><p>Um momento exclusivo com os brasileiros que fazem história na PBR. Também em todas as experiências.</p><span class="tag">Tem Brasil na arena da PBR</span></div></article>
 <article class="step wide" id="bastidores"><div class="in"><span class="n">05 / VIP Ranch</span><h3>Os bastidores da PBR.</h3><p>O backstage com a PBR, para ver o espetáculo que vai além da arena. E uma noite das Finais assistida de um camarote.</p><span class="tag">O privilégio de ver além da arena</span></div>
 <figure><img src="assets/bastidores-fort-worth-2026.webp" alt="Grupo de cowboys reunido no vestiário, nos bastidores da Final Mundial da PBR 2026" width="1125" height="1500" style="object-position:50% 62%"></figure></article>
 </div>
@@ -385,9 +402,11 @@ footer p{margin-left:auto;max-width:520px;text-align:right}
 </div></section>
 
 <section class="grit" id="regra"><div class="wrap">
-<span class="kick">Como funciona</span>
+<div class="duo regra"><div><span class="kick">Como funciona</span>
 <h2>Oito segundos. <em>Nota até 100.</em></h2>
 <p class="lead">O que você precisa saber antes de ver ao vivo. O peão precisa ficar <b>8 segundos</b> em cima do touro, segurando a corda com uma mão. Se a mão livre encostar no touro, a montaria não vale.</p>
+</div>
+<figure><img src="assets/final-mundial-2026-montaria.webp" alt="Peão em cima do touro com a mão livre no alto, na Final Mundial da PBR 2026" width="952" height="1270" style="object-position:50% 30%"></figure></div>
 <div class="score">
 <div class="sc"><b>50</b><h4>O peão</h4><p>Até 50 pontos pelo controle e pelo estilo em cima do touro.</p></div>
 <div class="op">+</div>
