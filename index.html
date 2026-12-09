@@ -186,7 +186,97 @@ footer p{margin-left:auto;max-width:520px;text-align:right}
  footer p{margin:0;text-align:left}
  .duo figure{max-width:440px;margin-inline:auto}
 }
-@media (max-width:520px){.top .wrap{gap:8px}.brand{gap:8px}.pbr{height:15px;width:99px}.fc{height:20px}.top nav a.cta{font-size:13px;letter-spacing:.8px;padding:8px 10px;margin-left:0}}
+@media (max-width:900px){
+ html{scroll-padding-top:104px}
+ body{font-size:21px;line-height:1.4}
+ section{padding:52px 0}
+ .wrap{width:calc(100% - 36px)}
+ /* topo: logos em cima, atalhos das secoes em faixa que desliza */
+ .top .wrap{width:100%;height:auto;display:block}
+ .brand{height:48px;padding:0 18px;gap:10px;justify-content:center}
+ .pbr{height:17px;width:112px}.fc{height:23px}
+ .top nav{margin:0;display:flex;gap:8px;overflow-x:auto;padding:0 18px 10px;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
+ .top nav::-webkit-scrollbar{display:none}
+ .top nav a,.top nav a:not(.cta){display:block;flex:none;font-size:15px;letter-spacing:1px;padding:9px 13px;border:1px solid rgba(255,255,255,.28);color:#fff;scroll-snap-align:start}
+ .top nav a.cta{order:-1;transform:none;margin:0;padding:9px 13px;border-color:var(--red);font-size:15px;letter-spacing:1px}
+ .top nav a.cta span{transform:none}
+ /* hero */
+ .hero .pic{height:auto;max-height:none;aspect-ratio:1/1;clip-path:none}
+ .hero .pic img{object-position:50% 30%}
+ .hero .pic:after{background:linear-gradient(0deg,#0b0b0b 0,rgba(11,11,11,.55) 22%,transparent 55%)}
+ .hero .txt{padding:0 18px 44px;margin-top:-74px}
+ h1{font-size:clamp(46px,14vw,76px)}
+ .hero .sub{font-size:23px;margin-top:14px}
+ .facts{gap:10px;margin-top:26px}
+ .fact{background:rgba(14,14,14,.86);border:1px solid var(--line);border-left:6px solid var(--red);padding:14px 14px 14px 16px}
+ .fact b{font-size:28px}.fact span{font-size:20px}
+ .btn{display:block;align-self:stretch;text-align:center;margin:26px 8px 0;padding:17px 12px;font-size:22px}
+ .tape{font-size:16px;padding:7px 0}
+ h2{font-size:clamp(40px,12vw,64px);line-height:.95}
+ .kick{font-size:11px;letter-spacing:2px;margin-bottom:14px;line-height:1.3}
+ .kick:before{flex:none;width:26px;height:10px}
+ .lead{font-size:21px;line-height:1.36;margin-top:14px}
+ /* cartoes */
+ .steps{gap:12px;margin-top:28px}
+ .step{padding:20px 18px 22px}
+ .step h3{font-size:32px;margin:8px 0 10px}
+ .step .tag{font-size:17px;margin-top:12px}
+ .step.wide .in{padding:20px 18px 22px}
+ .step.wide figure{aspect-ratio:4/3.4}
+ .duo{gap:30px}
+ .duo figure{max-width:none;width:calc(100% - 14px);margin:0;justify-self:start;transform:rotate(-1deg);border-width:5px;box-shadow:9px 9px 0 var(--red)}
+ .duo figure img{aspect-ratio:5/4}
+ .bone .duo{display:flex;flex-direction:column}
+ .list{gap:10px;margin-top:22px}
+ .row{grid-template-columns:50px 1fr}
+ .row .k{font-size:26px}
+ .row .v{padding:12px 14px 14px}
+ .row h4{font-size:24px}
+ .row p{font-size:21px;line-height:1.32}
+ .people{gap:10px;margin-top:20px}
+ .person{padding:14px 16px}.person h4{font-size:30px}.person q{font-size:21px}
+ .chips span{font-size:18px;padding:6px 12px}
+ .exp{gap:12px;margin-top:26px}
+ .card{padding-bottom:18px}
+ .card h3{font-size:34px;padding:14px 16px 11px}
+ .card p{padding:14px 16px 0;font-size:21px;line-height:1.36}
+ .inc{font-size:20px;padding:14px 16px;margin-top:16px}
+ /* nota: 50 + 50 lado a lado, 100 embaixo */
+ .score{grid-template-columns:1fr 1fr;gap:10px;margin-top:26px}
+ .op{display:none}
+ .sc{padding:16px 12px}
+ .sc b{font-size:76px}
+ .sc h4{font-size:21px;margin:8px 0 4px}
+ .sc p{font-size:19px;line-height:1.3}
+ .sc.t{grid-column:1/-1;display:grid;grid-template-columns:auto 1fr;gap:0 16px;text-align:left;align-items:center;padding:16px}
+ .sc.t b{grid-row:1/3;font-size:92px}
+ .sc.t h4{margin:0;align-self:end}.sc.t p{align-self:start}
+ .champs{gap:10px;margin-top:26px}
+ .ch{padding:18px 16px}.ch h4{font-size:30px}.ch p{font-size:20px}.ch:after{font-size:96px;top:-12px}
+ .ch p:empty,.ch p.e{display:none}
+ .big{flex-wrap:nowrap;align-items:center;gap:16px;margin-top:28px}
+ .big b{font-size:150px;line-height:.8}
+ .big span{font-size:23px;line-height:1.08;padding:0}
+ .src{font-size:14px;margin-top:12px}
+ .faq{gap:8px;margin-top:24px}
+ summary{grid-template-columns:48px 1fr 38px;font-size:23px;min-height:60px}
+ summary .k{font-size:22px}
+ summary .q{padding:14px 12px}
+ details p{padding:2px 14px 18px 14px;font-size:21px;line-height:1.38}
+ .serv{margin-top:24px}
+ .serv dt{font-size:15px;letter-spacing:1.5px;padding:9px 14px 7px}
+ .serv dd{padding:12px 14px 16px;font-size:21px;line-height:1.36}
+ .note{font-size:17px}
+ footer{padding:30px 0}
+ footer .wrap{gap:12px}
+ footer .pbr{height:20px;width:132px}footer .fc{height:28px}
+ footer p{flex-basis:100%;margin:6px 0 0}
+ .gap-m{margin-top:44px!important}
+ h1 em,h2 em{display:block}
+ h1,h2,h3,h4{text-wrap:balance}
+ .bone .duo figure{width:min(78%,300px);align-self:center}
+ .bone .duo figure img{aspect-ratio:4/5}
+}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 
@@ -239,7 +329,7 @@ footer p{margin-left:auto;max-width:520px;text-align:right}
 <p class="lead">Quem acompanha a PBR de longe conhece a arena pelo ângulo da câmera. Em maio de 2027, dá para trocar o sofá pela arquibancada de Glendale, no Arizona.</p>
 <div class="steps">
 <article class="step"><span class="n">01 / A arena</span><h3>Quatro noites de finais.</h3><p>Ingressos para as quatro noites da PBR World Finals, de <b>20 a 23 de maio de 2027</b>, na Desert Diamond Arena.</p><span class="tag">Em qualquer uma das três experiências</span></article>
-<article class="step"><span class="n">02 / A torcida</span><h3>Você não torce sozinho.</h3><p>O grupo brasileiro senta junto nas quatro noites. Todo mundo com a camiseta e o boné do <b>kit da torcida brasileira</b>.</p><span class="tag">Torcer em grupo é outra coisa</span></article>
+<article class="step"><span class="n">02 / A torcida</span><h3>Você não torce sozinho.</h3><p>O grupo brasileiro senta junto nas quatro noites. Todo mundo com a camiseta e o boné do <b>kit da torcida brasileira</b>.</p><span class="tag">Torcer sozinho é uma coisa. Torcer em grupo é outra.</span></article>
 <article class="step"><span class="n">03 / Do embarque à arena</span><h3>Inglês? Não precisa.</h3><p>Em todas as experiências, a equipe FarmConnection é bilíngue e fica com o grupo no destino, com seguro viagem incluso. Quem vai no voo do grupo ainda tem tradutor a bordo, no check-in, na imigração e nas conexões.</p><span class="tag">O cuidado começa no Brasil</span></article>
 <article class="step"><span class="n">04 / Os brasileiros</span><h3>Encontro com os peões brasileiros.</h3><p>Um momento exclusivo com os brasileiros que fazem história na PBR. Também em todas as experiências.</p><span class="tag">Tem Brasil na arena da PBR</span></article>
 <article class="step wide" id="bastidores"><div class="in"><span class="n">05 / VIP Ranch</span><h3>Os bastidores da PBR.</h3><p>O backstage com a PBR, para ver o espetáculo que vai além da arena. E uma noite das Finais assistida de um camarote.</p><span class="tag">O privilégio de ver além da arena</span></div>
@@ -269,14 +359,14 @@ footer p{margin-left:auto;max-width:520px;text-align:right}
 <div class="row"><div class="k">03</div><div class="v"><h4>Van Sprinter privativa</h4><p>Nos traslados e no passeio.</p></div></div>
 <div class="row"><div class="k">04</div><div class="v"><h4>Kit VIP</h4><p>O kit de boas-vindas de quem vai no VIP Ranch.</p></div></div>
 </div>
-<div style="margin-top:64px"><span class="kick">Quem conduz</span>
+<div class="gap-m" style="margin-top:64px"><span class="kick">Quem conduz</span>
 <h2>À frente <em>da viagem.</em></h2>
 <p class="lead">A Viagem PBR é organizada pela FarmConnection, de Bruno Dupin e Camila Telles.</p>
 <div class="people">
 <div class="person"><small>Sócio fundador</small><h4>Bruno Dupin</h4><q>O agro muito além da porteira.</q></div>
 <div class="person"><small>CEO FarmConnection</small><h4>Camila Telles</h4><q>Eu vejo o agro em tudo.</q></div>
 </div></div>
-<div style="margin-top:56px"><span class="kick">Quem vai junto</span>
+<div class="gap-m" style="margin-top:56px"><span class="kick">Quem vai junto</span>
 <h3 style="font-size:clamp(34px,4.6vw,60px)">Influenciadores do agro <em style="font-style:normal;color:var(--red2)">na mesma viagem.</em></h3>
 <p class="lead">Além do Bruno e da Camila, nomes do FARM Squad que vivem o agro todo dia e mostram o campo para milhões de pessoas também vão para a PBR.</p>
 <div class="chips"><span><i>Nathan Lima</i></span><span><i>José Marcos</i></span><span><i>Giane Cardozo</i></span><span><i>Gustavo Scalabrin</i></span><span><i>Pimentinha</i></span><span><i>Monyque Isabella Costa</i></span></div>
@@ -321,7 +411,7 @@ footer p{margin-left:auto;max-width:520px;text-align:right}
 </div>
 <div class="champs">
 <div class="ch"><h4>Adriano Moraes</h4><p class="y">1994 · 2001 · 2006</p><p>O primeiro campeão mundial da história da PBR.</p></div>
-<div class="ch"><h4>Silvano Alves</h4><p class="y">2011 · 2012 · 2014</p><p>&nbsp;</p></div>
+<div class="ch"><h4>Silvano Alves</h4><p class="y">2011 · 2012 · 2014</p><p class="e">&nbsp;</p></div>
 <div class="ch"><h4>José Vitor Leme</h4><p class="y">2020 · 2021 · 2025</p><p>O último veio na maior virada da história da PBR, segundo a própria liga.</p></div>
 </div>
 <div class="big"><b>9</b><span>dos 23 campeões mundiais da PBR até 2026 são do Brasil. Fora dos EUA, nenhum país chega perto.</span></div>
