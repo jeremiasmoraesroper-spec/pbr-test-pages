@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Viagem PBR 2027 | Farm Connection nas Finais Mundiais da PBR</title>
+<meta name="description" content="A FarmConnection leva um grupo de brasileiros para as Finais Mundiais da PBR, de 20 a 23 de maio de 2027, em Glendale, no Arizona.">
+<meta name="theme-color" content="#0b0b0b">
+<style>
+@font-face{font-family:"Fixture Cond";src:url(assets/fx-cblack.woff2) format("woff2");font-weight:900;font-display:swap}
+@font-face{font-family:"Fixture Cond";src:url(assets/fx-csemi.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Fixture Cond";src:url(assets/fx-cmed.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Fixture Exp";src:url(assets/fx-xblack.woff2) format("woff2");font-weight:900;font-display:swap}
+:root{--red:#C81E1E;--red2:#E0261F;--ink:#0b0b0b;--coal:#151515;--bone:#F2EFE9;--mute:#b9b4ab;--line:rgba(255,255,255,.14);--sk:-17deg}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+html,body{overflow-x:hidden}body{background:var(--ink);color:var(--bone);font:600 25px/1.36 "Fixture Cond","Arial Narrow",Arial,sans-serif;letter-spacing:.2px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.grit{background:#0b0b0b url(assets/grit.webp) center/cover}
+.grit-red{background:var(--red);position:relative}
+.grit-red:before,.bone:before{content:"";position:absolute;inset:0;background:url(assets/tex-light.webp) center/900px;mix-blend-mode:multiply;opacity:.55;pointer-events:none}
+.bone{background:var(--bone);color:var(--ink);position:relative}
+.bone:before{opacity:.35}
+section{position:relative;padding:84px 0}
+section>.wrap{position:relative}
+h1,h2,h3{font-family:"Fixture Cond","Arial Narrow",sans-serif;font-weight:900;text-transform:uppercase;line-height:.92;letter-spacing:.5px}
+h2{font-size:clamp(44px,7vw,88px)}
+h2 em,h1 em{font-style:normal;color:var(--red2)}
+.bone h2 em{color:var(--red)}
+.grit-red h2 em{color:var(--ink)}
+.kick{font:900 13px/1 "Fixture Exp",sans-serif;letter-spacing:2.5px;text-transform:uppercase;display:inline-flex;align-items:center;gap:10px;margin-bottom:18px;color:var(--bone)}
+.kick:before{content:"";width:34px;height:12px;background:var(--red);transform:skewX(var(--sk))}
+.bone .kick{color:var(--ink)}
+.grit-red .kick:before{background:var(--ink)}
+.lead{font-size:clamp(23px,2.3vw,29px);line-height:1.3;max-width:760px;margin-top:18px;color:#e6e2da}
+.bone .lead{color:#2a2a2a}
+.grit-red .lead{color:#fff}
+
+/* topo */
+.top{position:sticky;top:0;z-index:50;background:rgba(8,8,8,.94);backdrop-filter:blur(6px);border-bottom:3px solid var(--red)}
+.top .wrap{display:flex;align-items:center;gap:18px;height:68px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.pbr{height:24px;width:auto;color:#fff}
+.x{font:900 12px "Fixture Exp";color:var(--red2)}
+.fc{height:30px;width:auto}
+.top nav{margin-left:auto;display:flex;gap:4px}
+.top nav a{font:900 16px "Fixture Cond";text-transform:uppercase;letter-spacing:1.2px;text-decoration:none;padding:9px 12px;color:#ddd}
+.top nav a:hover,.top nav a:focus-visible{background:var(--red);color:#fff;outline:0}
+.top nav a.cta{background:var(--red);color:#fff;transform:skewX(var(--sk));padding:9px 18px;margin-left:8px}.top nav a.cta{white-space:nowrap}
+.top nav a.cta span{display:block;transform:skewX(17deg)}
+
+/* hero */
+.hero{padding:0;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:1.08fr .92fr;min-height:min(760px,88vh)}
+.hero .txt{padding:72px 40px 64px max(20px,calc((100vw - 1180px)/2));display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2}
+h1{font-size:clamp(54px,8.2vw,124px)}
+.hero .sub{font:600 clamp(22px,2.4vw,30px)/1.2 "Fixture Cond";margin-top:20px;color:#e9e5dd}
+.hero .pic{position:relative;margin-left:-90px;clip-path:polygon(22% 0,100% 0,100% 100%,0 100%)}
+.hero .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 38%;filter:contrast(1.08) saturate(.9)}
+.hero .pic:after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(200,30,30,.78) 0,rgba(200,30,30,.0) 34%),linear-gradient(0deg,rgba(0,0,0,.55),transparent 40%)}
+.cred{position:absolute;right:14px;bottom:12px;z-index:3;font:600 12px "Fixture Cond";letter-spacing:1px;text-transform:uppercase;color:#fff;background:rgba(0,0,0,.6);padding:4px 8px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:34px;max-width:620px}
+.fact{border-left:6px solid var(--red);padding:4px 0 4px 14px}
+.fact small{display:block;font:900 11px "Fixture Exp";letter-spacing:2px;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
+.fact b{display:block;font:900 clamp(24px,2.6vw,34px)/1 "Fixture Cond";text-transform:uppercase}
+.fact span{display:block;font-size:21px;color:#d6d1c8;margin-top:4px}
+.btn{display:inline-block;margin-top:34px;background:var(--red);color:#fff;text-decoration:none;font:900 22px "Fixture Cond";text-transform:uppercase;letter-spacing:1.5px;padding:16px 34px;transform:skewX(var(--sk));align-self:flex-start;border:0}
+.btn span{display:block;transform:skewX(17deg)}
+.btn:hover,.btn:focus-visible{background:#fff;color:var(--ink);outline:0}
+.grit-red .btn{background:var(--ink)}
+.tape{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;font:900 20px "Fixture Cond";letter-spacing:3px;text-transform:uppercase;padding:9px 0;border-block:2px solid #000}
+.tape span{display:inline-block;padding-right:34px}
+
+/* blocos numerados */
+.steps{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:44px}
+.step{background:rgba(14,14,14,.86);border:1px solid var(--line);padding:26px 26px 28px;position:relative}
+.step .n{font:900 13px "Fixture Exp";letter-spacing:2px;color:var(--red2);text-transform:uppercase}
+.step h3{font-size:clamp(30px,3.4vw,44px);margin:10px 0 12px}
+.step p{color:#ddd8cf}
+.step .tag{display:inline-block;margin-top:14px;font:600 19px "Fixture Cond";text-transform:uppercase;letter-spacing:1.4px;color:#fff;border-bottom:3px solid var(--red)}
+.bone .step{background:#fff;border:2px solid var(--ink)}
+.bone .step p{color:#2b2b2b}.bone .step .n{color:var(--red)}.bone .step .tag{color:var(--ink)}
+.step.wide{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;padding:0;overflow:hidden}
+.step.wide .in{padding:30px}
+.step.wide figure{position:relative;height:100%;min-height:340px}
+.step.wide figure img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+figcaption{position:absolute;left:0;bottom:0;background:var(--red);color:#fff;font:900 14px "Fixture Cond";letter-spacing:1.5px;text-transform:uppercase;padding:6px 12px}
+
+/* foto + texto */
+.duo{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:center}
+.duo figure{position:relative;transform:rotate(-1.2deg);border:6px solid #fff;box-shadow:14px 14px 0 var(--red)}
+.duo figure img{width:100%;aspect-ratio:4/5;object-fit:cover}.duo figure{width:100%;max-width:460px;justify-self:center}
+.bw img{filter:grayscale(1) contrast(1.2)}.bone .duo figure{border-color:var(--ink)}
+
+/* listas */
+.list{display:grid;gap:12px;margin-top:30px}.list.two{grid-template-columns:1fr 1fr}
+.row{display:grid;grid-template-columns:74px 1fr;background:rgba(14,14,14,.86);border:1px solid var(--line)}
+.row .k{background:var(--red);color:#fff;font:900 34px/1 "Fixture Cond";display:flex;align-items:center;justify-content:center}
+.row .v{padding:14px 18px}
+.row h4{font:900 28px/1 "Fixture Cond";text-transform:uppercase;letter-spacing:.6px;margin-bottom:5px}
+.row p{font-size:24px;line-height:1.28;color:#ddd8cf}
+.bone .row{background:#fff;border:2px solid var(--ink)}.bone .row p{color:#2b2b2b}
+.grit-red .row{background:rgba(0,0,0,.82);border-color:#000}.grit-red .row .k{background:#fff;color:var(--ink)}
+
+/* experiencias */
+.exp{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.card{background:#fff;color:var(--ink);border:3px solid var(--ink);padding:0 0 24px;position:relative}
+.card h3{background:var(--ink);color:#fff;font-size:40px;padding:18px 22px 14px}
+.card.vip h3{background:var(--red)}
+.card p{padding:18px 22px 0;font-size:24px;line-height:1.3}
+.card small{display:block;padding:12px 22px 0;font:600 15px "Fixture Cond";letter-spacing:1px;text-transform:uppercase;color:#666}
+.inc{margin-top:26px;border:2px dashed var(--ink);padding:16px 20px;font-size:24px}
+.inc b{font-weight:900;text-transform:uppercase}
+
+/* numeros */
+.score{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:16px;align-items:stretch;margin-top:40px}
+.sc{background:rgba(14,14,14,.86);border:1px solid var(--line);padding:22px;text-align:center}
+.sc b{display:block;font:900 clamp(72px,10vw,128px)/.85 "Fixture Cond";color:#fff}
+.sc.t b{color:var(--red2)}
+.sc h4{font:900 22px "Fixture Cond";text-transform:uppercase;letter-spacing:1px;margin:10px 0 6px}
+.sc p{font-size:21px;color:#d6d1c8}
+.op{font:900 60px/1 "Fixture Cond";align-self:center;color:var(--red2)}
+.champs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:38px}
+.ch{background:var(--ink);color:#fff;padding:22px;position:relative;overflow:hidden}
+.ch:after{content:"3×";position:absolute;right:-6px;top:-16px;font:900 120px/1 "Fixture Cond";color:rgba(200,30,30,.9)}
+.ch h4{font:900 34px/1 "Fixture Cond";text-transform:uppercase;position:relative;z-index:1;max-width:70%}
+.ch .y{font:900 15px "Fixture Exp";letter-spacing:1.5px;margin:12px 0 8px;color:#fff;position:relative;z-index:1}
+.ch p{font-size:21px;color:#d6d1c8;position:relative;z-index:1}
+.big{display:flex;align-items:flex-end;gap:22px;margin-top:40px;flex-wrap:wrap}
+.big b{font:900 clamp(120px,19vw,250px)/.78 "Fixture Cond";color:var(--red)}
+.big span{font:900 clamp(26px,3.4vw,46px)/1 "Fixture Cond";text-transform:uppercase;max-width:520px;padding-bottom:10px}
+.src{font:500 16px "Fixture Cond";letter-spacing:1px;text-transform:uppercase;color:#8d887f;margin-top:16px}
+.bone .src{color:#666}
+
+/* pessoas */
+.people{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px}
+.person{border-left:8px solid var(--red);background:rgba(14,14,14,.86);padding:18px 20px}
+.person small{font:900 11px "Fixture Exp";letter-spacing:2px;text-transform:uppercase;color:var(--mute)}
+.person h4{font:900 34px/1 "Fixture Cond";text-transform:uppercase;margin:8px 0}
+.person q{font-size:24px;font-style:italic;color:#e6e2da}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chips span{font:900 21px "Fixture Cond";text-transform:uppercase;letter-spacing:1px;border:2px solid #fff;padding:7px 14px;transform:skewX(var(--sk))}
+.chips span i{display:block;font-style:normal;transform:skewX(17deg)}
+
+/* faq */
+.faq{display:grid;gap:10px;margin-top:36px}
+details{background:#fff;border:2px solid var(--ink)}
+summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:64px 1fr 40px;align-items:center;font:900 clamp(22px,2.4vw,28px)/1.05 "Fixture Cond";text-transform:uppercase;min-height:64px}
+summary::-webkit-details-marker{display:none}
+summary .k{background:var(--ink);color:#fff;align-self:stretch;display:flex;align-items:center;justify-content:center;font-size:26px}
+summary .q{padding:14px 18px}
+summary:after{content:"+";font:900 34px "Fixture Cond";color:var(--red);text-align:center}
+details[open] summary:after{content:"–"}
+details[open] summary .k{background:var(--red)}
+details p{padding:0 18px 20px 82px;font-size:24px;color:#222}
+summary:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+
+/* servico */
+.serv{margin-top:36px;border:3px solid #fff}
+.serv div{display:grid;grid-template-columns:200px 1fr;border-bottom:1px solid var(--line)}
+.serv div:last-child{border:0}
+.serv dt{background:#fff;color:var(--ink);font:900 24px "Fixture Cond";text-transform:uppercase;padding:16px 18px}
+.serv dd{padding:16px 20px;font-size:25px}
+.note{margin-top:22px;font-size:19px;color:#a9a49b;max-width:860px}
+footer{background:#000;border-top:6px solid var(--red);padding:40px 0;font-size:15px;color:#9a958c}
+footer .wrap{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+footer .pbr{height:30px}footer .fc{height:38px}
+footer p{margin-left:auto;max-width:520px;text-align:right}
+
+@media (max-width:900px){
+ body{font-size:21px}
+ section{padding:60px 0}
+ .top nav a:not(.cta){display:none}
+ .top .wrap{height:60px}.pbr{height:19px}.fc{height:24px}
+ .hero .grid{grid-template-columns:1fr;min-height:0}
+ .hero .txt{padding:44px 20px 40px;order:2}
+ .hero .pic{order:1;margin:0;clip-path:polygon(0 0,100% 0,100% 88%,0 100%);height:62vw;max-height:420px}
+ .steps,.exp,.champs,.people,.duo,.list.two{grid-template-columns:1fr!important}
+ .step.wide{grid-template-columns:1fr;gap:0}.step.wide figure{min-height:0;aspect-ratio:4/3;order:-1}
+ .score{grid-template-columns:1fr}.op{justify-self:center;font-size:44px}
+ .facts{grid-template-columns:1fr}
+ .serv div{grid-template-columns:1fr}
+ details p{padding-left:18px}
+ summary{grid-template-columns:52px 1fr 36px}
+ footer p{margin:0;text-align:left}
+ .duo figure{max-width:440px;margin-inline:auto}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+
+<header class="top"><div class="wrap">
+<a class="brand" href="#topo" aria-label="PBR e Farm Connection"><svg class="pbr" role="img" aria-label="PBR" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"  viewBox="0 0 416.574 63.04">
+<defs>
+<clipPath id="clip-0">
+<path clip-rule="nonzero" d="M 2.914062 0 L 136 0 L 136 62.09375 L 2.914062 62.09375 Z M 2.914062 0 "/>
+</clipPath>
+<clipPath id="clip-1">
+<path clip-rule="nonzero" d="M 141 0 L 275 0 L 275 62.09375 L 141 62.09375 Z M 141 0 "/>
+</clipPath>
+<clipPath id="clip-2">
+<path clip-rule="nonzero" d="M 280 0 L 413.238281 0 L 413.238281 62.09375 L 280 62.09375 Z M 280 0 "/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip-0)">
+<path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 94.671875 14.9375 L 55.414062 14.9375 L 50.066406 31.554688 L 89.324219 31.554688 Z M 2.914062 62.09375 C 2.914062 62.09375 16.308594 16.304688 18.195312 11.777344 C 21.886719 2.9375 8.222656 0.046875 8.222656 0.046875 L 121.550781 0.046875 C 129.726562 0.0507812 137.074219 -0.96875 135.066406 6.28125 C 133.0625 13.542969 128.933594 27.761719 127.355469 32.242188 C 125.050781 38.789062 119.25 42.292969 107.222656 42.292969 L 46.710938 42.292969 C 46.710938 42.292969 45.027344 46.746094 44.25 49.539062 C 42.796875 54.757812 55.9375 62.09375 55.9375 62.09375 Z M 2.914062 62.09375 "/>
+</g>
+<g clip-path="url(#clip-1)">
+<path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 226.691406 36.457031 L 187.421875 36.457031 L 184 47.535156 L 223.265625 47.535156 Z M 233.394531 14.9375 L 194.125 14.9375 L 190.695312 26.007812 L 229.957031 26.007812 Z M 141.628906 62.09375 C 141.628906 62.09375 155.015625 16.300781 156.921875 11.769531 C 160.601562 2.9375 146.945312 0.0507812 146.945312 0.0507812 L 260.273438 0.0507812 C 268.441406 0.0507812 275.804688 -0.96875 273.792969 6.28125 C 271.792969 13.542969 270.835938 16.96875 269.257812 21.457031 C 266.949219 28 259.191406 30.382812 251.910156 30.699219 C 261.28125 32.214844 265.539062 35.222656 263.808594 40.347656 C 262.515625 44.164062 260.792969 49.382812 259.9375 52.605469 C 258.3125 58.683594 251.5625 62.09375 238 62.09375 Z M 141.628906 62.09375 "/>
+</g>
+<g clip-path="url(#clip-2)">
+<path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 399.386719 0.0507812 L 286.058594 0.0507812 C 286.058594 0.0507812 299.722656 2.9375 296.03125 11.769531 C 294.128906 16.304688 280.742188 62.09375 280.742188 62.09375 L 291.765625 62.082031 C 291.800781 61.789062 293.496094 48.496094 302.90625 38.007812 C 308.136719 32.179688 312.621094 26.476562 318.1875 24.339844 C 322.1875 22.804688 327.296875 24.019531 330.304688 22.894531 C 336.503906 19.042969 340.902344 17.980469 340.902344 17.980469 C 340.902344 17.980469 341.089844 13.261719 346.441406 12.707031 C 350.082031 12.328125 355.472656 10.835938 359.085938 9.433594 C 360.867188 8.742188 362.410156 7.703125 362.714844 7.558594 C 365.210938 6.367188 365.394531 9.667969 364.261719 10.652344 C 362.199219 12.445312 351.308594 17.949219 350.753906 17.902344 C 350.753906 17.902344 356.195312 19.671875 365.628906 18.507812 C 366.816406 18.367188 369.1875 17.386719 370.410156 16.648438 C 371.945312 15.726562 373.027344 16.597656 372.949219 17.617188 C 372.648438 21.46875 360.933594 24.566406 360.933594 24.566406 C 360.933594 24.566406 363.171875 26.515625 364.054688 27.742188 C 364.941406 28.96875 364.371094 29.585938 365.484375 31.21875 C 366.597656 32.863281 368.925781 35.519531 370.65625 37.453125 C 372.402344 39.386719 372.464844 39.84375 373.351562 40.828125 C 374.234375 41.800781 375.789062 42.738281 376.5 43.710938 C 377.195312 44.671875 376.890625 45.382812 376.347656 46.59375 C 375.789062 47.796875 374.890625 48.265625 374.890625 48.265625 C 374.890625 48.265625 374.675781 49.351562 374.097656 49.972656 C 373.527344 50.605469 373.285156 50.238281 372.820312 50.65625 C 372.363281 51.085938 372.210938 52.804688 370.152344 52.550781 C 368.089844 52.285156 366.066406 50.703125 364.207031 50.402344 C 362.335938 50.109375 359.515625 52.792969 356.9375 53.511719 C 354.34375 54.234375 351.851562 53.476562 350.839844 53.019531 C 349.816406 52.550781 349.261719 52.234375 349.261719 52.234375 C 349.261719 52.234375 347.390625 51.25 348.023438 54.929688 C 348.585938 58.273438 351.066406 61.457031 351.511719 62.003906 L 394.902344 61.953125 L 384.621094 42.292969 L 385.066406 42.292969 C 397.085938 42.292969 402.878906 38.789062 405.1875 32.242188 C 406.757812 27.761719 410.894531 13.542969 412.90625 6.277344 C 414.910156 -0.972656 407.566406 0.0507812 399.386719 0.0507812 "/>
+</g>
+</svg>
+<span class="x">×</span><img class="fc" src="assets/farm-connection.webp" alt="Farm Connection" width="799" height="161"></a>
+<nav aria-label="Seções"><a href="#por-dentro">Por dentro</a><a href="#viagem">A viagem</a><a href="#experiencias">Experiências</a><a href="#regra">A regra</a><a href="#brasil">Brasil na PBR</a><a href="#duvidas">Dúvidas</a><a class="cta" href="#participar"><span>Como participar</span></a></nav>
+</div></header>
+
+<main id="topo">
+<section class="hero grit"><div class="grid">
+<div class="txt">
+<span class="kick">Viagem PBR 2027 / FarmConnection</span>
+<h1>Você já viu a PBR pela tela. <em>Agora, por dentro.</em></h1>
+<p class="sub">Muito além dos oito segundos.</p>
+<div class="facts">
+<div class="fact"><small>O evento</small><b>20 a 23 de maio de 2027</b><span>Desert Diamond Arena · Glendale, Arizona</span></div>
+<div class="fact"><small>A viagem</small><b>18 a 25 de maio de 2027</b><span>GRU → Phoenix, Arizona → GRU</span></div>
+</div>
+<a class="btn" href="#participar"><span>Quero fazer parte</span></a>
+</div>
+<div class="pic"><img src="assets/final-mundial-2026-arena.webp" alt="Montaria em touro na arena da Final Mundial da PBR 2026, em Fort Worth, Texas" width="952" height="1270" fetchpriority="high"><span class="cred">Final Mundial PBR 2026 · Fort Worth, Texas · Foto: PBR</span></div>
+</div></section>
+<div class="tape" aria-hidden="true"><span>PBR World Finals 2027 /</span><span>Glendale, Arizona /</span><span>20 a 23 de maio /</span><span>Viagem PBR 2027 /</span><span>PBR World Finals 2027 /</span><span>Glendale, Arizona /</span><span>20 a 23 de maio /</span><span>Viagem PBR 2027 /</span><span>PBR World Finals 2027 /</span><span>Glendale, Arizona /</span><span>20 a 23 de maio /</span><span>Viagem PBR 2027 /</span><span>PBR World Finals 2027 /</span><span>Glendale, Arizona /</span><span>20 a 23 de maio /</span><span>Viagem PBR 2027 /</span><span>PBR World Finals 2027 /</span><span>Glendale, Arizona /</span><span>20 a 23 de maio /</span><span>Viagem PBR 2027 /</span><span>PBR World Finals 2027 /</span><span>Glendale, Arizona /</span><span>20 a 23 de maio /</span><span>Viagem PBR 2027 /</span></div>
+
+<section class="grit" id="por-dentro"><div class="wrap">
+<span class="kick">PBR World Finals 2027 / Glendale, Arizona</span>
+<h2>A experiência <em>por dentro</em></h2>
+<p class="lead">Quem acompanha a PBR de longe conhece a arena pelo ângulo da câmera. Em maio de 2027, dá para trocar o sofá pela arquibancada de Glendale, no Arizona.</p>
+<div class="steps">
+<article class="step"><span class="n">01 / A arena</span><h3>Quatro noites de finais.</h3><p>Ingressos para as quatro noites da PBR World Finals, de <b>20 a 23 de maio de 2027</b>, na Desert Diamond Arena.</p><span class="tag">Em qualquer uma das três experiências</span></article>
+<article class="step"><span class="n">02 / A torcida</span><h3>Você não torce sozinho.</h3><p>O grupo brasileiro senta junto nas quatro noites. Todo mundo com a camiseta e o boné do <b>kit da torcida brasileira</b>.</p><span class="tag">Torcer em grupo é outra coisa</span></article>
+<article class="step"><span class="n">03 / Do embarque à arena</span><h3>Inglês? Não precisa.</h3><p>Em todas as experiências, a equipe FarmConnection é bilíngue e fica com o grupo no destino, com seguro viagem incluso. Quem vai no voo do grupo ainda tem tradutor a bordo, no check-in, na imigração e nas conexões.</p><span class="tag">O cuidado começa no Brasil</span></article>
+<article class="step"><span class="n">04 / Os brasileiros</span><h3>Encontro com os peões brasileiros.</h3><p>Um momento exclusivo com os brasileiros que fazem história na PBR. Também em todas as experiências.</p><span class="tag">Tem Brasil na arena da PBR</span></article>
+<article class="step wide" id="bastidores"><div class="in"><span class="n">05 / VIP Ranch</span><h3>Os bastidores da PBR.</h3><p>O backstage com a PBR, para ver o espetáculo que vai além da arena. E uma noite das Finais assistida de um camarote.</p><span class="tag">O privilégio de ver além da arena</span></div>
+<figure><img src="assets/bastidores-fort-worth-2026.webp" alt="Grupo de cowboys reunido no vestiário, nos bastidores da Final Mundial da PBR 2026" width="1125" height="1500" style="object-position:50% 62%"><figcaption>Bastidores · Final Mundial PBR 2026 · Fort Worth, Texas</figcaption></figure></article>
+</div>
+</div></section>
+
+<section class="grit-red" id="viagem"><div class="wrap">
+<div class="duo">
+<figure><img src="assets/final-mundial-2026-torcida.webp" alt="Torcida na arquibancada com a bandeira do Brasil na Final Mundial da PBR 2026" width="952" height="1270" style="object-position:50% 62%"><figcaption>Torcida · Final Mundial PBR 2026 · Fort Worth, Texas · Foto: PBR</figcaption></figure>
+<div><span class="kick">Glendale e VIP Ranch</span>
+<h2>Não é só sobre <em>o rodeio.</em></h2>
+<p class="lead">A montaria passa em segundos. A viagem, não.</p>
+<div class="list">
+<div class="row"><div class="k">01</div><div class="v"><h4>Da arena ao hotel, a pé</h4><p>7 noites no Renaissance Phoenix Glendale, ou similar, a cerca de 5 minutos a pé da Desert Diamond Arena e do Westgate Entertainment District. Isso vale para as três experiências.</p></div></div>
+<div class="row"><div class="k">02</div><div class="v"><h4>Welcome Happy Hour</h4><p>A noite de boas-vindas para o grupo se conhecer e brindar a viagem. Também está em todas as experiências.</p></div></div>
+<div class="row"><div class="k">03</div><div class="v"><h4>O Rancho da PBR FarmConnection</h4><p>Acesso VIP ao Rancho nas noites de Finais, com hospitalidade, gastronomia e networking. Exclusivo do VIP Ranch.</p></div></div>
+</div></div></div>
+</div></section>
+
+<section class="grit"><div class="wrap">
+<span class="kick">Também no VIP Ranch</span>
+<h2>Fora da arena, <em>o Arizona.</em></h2>
+<div class="list two">
+<div class="row"><div class="k">01</div><div class="v"><h4>Sedona</h4><p>Um dia de turismo com guia bilíngue.</p></div></div>
+<div class="row"><div class="k">02</div><div class="v"><h4>Gastronomia</h4><p>Café da manhã, almoços e jantares durante a viagem, com jantares de boas-vindas e de encerramento.</p></div></div>
+<div class="row"><div class="k">03</div><div class="v"><h4>Van Sprinter privativa</h4><p>Nos traslados e no passeio.</p></div></div>
+<div class="row"><div class="k">04</div><div class="v"><h4>Kit VIP</h4><p>O kit de boas-vindas de quem vai no VIP Ranch.</p></div></div>
+</div>
+<div style="margin-top:64px"><span class="kick">Quem conduz</span>
+<h2>À frente <em>da viagem.</em></h2>
+<p class="lead">A Viagem PBR é organizada pela FarmConnection, de Bruno Dupin e Camila Telles.</p>
+<div class="people">
+<div class="person"><small>Sócio fundador</small><h4>Bruno Dupin</h4><q>O agro muito além da porteira.</q></div>
+<div class="person"><small>CEO FarmConnection</small><h4>Camila Telles</h4><q>Eu vejo o agro em tudo.</q></div>
+</div></div>
+<div style="margin-top:56px"><span class="kick">Quem vai junto</span>
+<h3 style="font-size:clamp(34px,4.6vw,60px)">Influenciadores do agro <em style="font-style:normal;color:var(--red2)">na mesma viagem.</em></h3>
+<p class="lead">Além do Bruno e da Camila, nomes do FARM Squad que vivem o agro todo dia e mostram o campo para milhões de pessoas também vão para a PBR.</p>
+<div class="chips"><span><i>Nathan Lima</i></span><span><i>José Marcos</i></span><span><i>Giane Cardozo</i></span><span><i>Gustavo Scalabrin</i></span><span><i>Pimentinha</i></span><span><i>Monyque Isabella Costa</i></span></div>
+</div>
+</div></section>
+
+<section class="bone" id="experiencias"><div class="wrap">
+<span class="kick">PBR World Finals 2027</span>
+<h2>Três formas de <em>viver a final.</em></h2>
+<div class="exp">
+<article class="card"><h3>Arena</h3><p>Você organiza o seu voo e encontra o grupo em Glendale.</p></article>
+<article class="card"><h3>Arena + Aéreo</h3><p>Soma o voo do grupo saindo de Guarulhos, tradutor e suporte com voo, malas e conexões, e o traslado.</p></article>
+<article class="card vip"><h3>VIP Ranch</h3><p>Soma o Rancho da PBR FarmConnection, uma noite de camarote, o backstage com a PBR, um talk VIP e um dia em Sedona.</p></article>
+</div>
+<p class="inc"><b>Todas incluem:</b> hospedagem, os ingressos das quatro noites, o encontro com os peões, o Welcome Happy Hour, o kit da torcida, a equipe bilíngue e o seguro.</p>
+</div></section>
+
+<section class="grit" id="regra"><div class="wrap">
+<span class="kick">Como funciona</span>
+<h2>Oito segundos. <em>Nota até 100.</em></h2>
+<p class="lead">O que você precisa saber antes de ver ao vivo. O peão precisa ficar <b>8 segundos</b> em cima do touro, segurando a corda com uma mão. Se a mão livre encostar no touro, a montaria não vale.</p>
+<div class="score">
+<div class="sc"><b>50</b><h4>O peão</h4><p>Até 50 pontos pelo controle e pelo estilo em cima do touro.</p></div>
+<div class="op">+</div>
+<div class="sc"><b>50</b><h4>O touro</h4><p>Até 50 pontos pela força e pela dificuldade de montar.</p></div>
+<div class="op">=</div>
+<div class="sc t"><b>100</b><h4>A nota final</h4><p>A soma das duas partes. Desde 2026, a PBR dá notas em décimos de ponto.</p></div>
+</div>
+<p class="src">Fonte: PBR (pbr.com)</p>
+<div class="steps">
+<article class="step"><span class="n">O touro</span><h3>O touro também é atleta.</h3><p>O touro sempre recebe nota, mesmo quando o peão cai antes dos 8 segundos. Quem cai antes não pontua. E a PBR elege o touro campeão do ano: em 2026, foi o <b>Ransom</b>.</p></article>
+<article class="step"><span class="n">As Finais</span><h3>Onde sai o campeão mundial.</h3><p>As Finais fecham a temporada e coroam o campeão do mundo. Em 2026, o título valeu um bônus de US$ 1 milhão. Em 2027, são de <b>20 a 23 de maio</b>, no Arizona.</p></article>
+</div>
+</div></section>
+
+<section class="bone" id="brasil"><div class="wrap">
+<div class="duo" style="grid-template-columns:1.15fr .85fr">
+<div><span class="kick">Brasil na PBR</span>
+<h2>Três tricampeões mundiais. <em>Todos brasileiros.</em></h2>
+<p class="lead">Na maior liga de montaria em touro do mundo, o Brasil não é coadjuvante. Só três peões na história ganharam o título mundial da PBR três vezes.</p></div>
+<figure class="bw"><img src="assets/final-mundial-2026-trofeu.webp" alt="Taça de campeão mundial da PBR na Final Mundial de 2026" width="952" height="1270"><figcaption>A taça · Final Mundial PBR 2026 · Foto: PBR</figcaption></figure>
+</div>
+<div class="champs">
+<div class="ch"><h4>Adriano Moraes</h4><p class="y">1994 · 2001 · 2006</p><p>O primeiro campeão mundial da história da PBR.</p></div>
+<div class="ch"><h4>Silvano Alves</h4><p class="y">2011 · 2012 · 2014</p><p>&nbsp;</p></div>
+<div class="ch"><h4>José Vitor Leme</h4><p class="y">2020 · 2021 · 2025</p><p>O último veio na maior virada da história da PBR, segundo a própria liga.</p></div>
+</div>
+<div class="big"><b>9</b><span>dos 23 campeões mundiais da PBR até 2026 são do Brasil. Fora dos EUA, nenhum país chega perto.</span></div>
+<p class="src">Fonte: PBR (pbr.com)</p>
+</div></section>
+
+<section class="grit-red" id="conexoes"><div class="wrap">
+<span class="kick">PBR × FarmConnection</span>
+<h2>A arena da PBR. <em>As conexões da Farm.</em></h2>
+<p class="lead">O que acontece quando a maior rede de conexões do agro encontra o maior espetáculo do rodeio? O campo ganha uma nova arena para fazer negócios.</p>
+<div class="list two">
+<div class="row"><div class="k">01</div><div class="v"><h4>Networking no Rancho</h4><p>O Rancho da PBR FarmConnection nas noites de Finais, com hospitalidade, gastronomia e networking. Exclusivo do VIP Ranch.</p></div></div>
+<div class="row"><div class="k">02</div><div class="v"><h4>Bate-papo com quem move o setor</h4><p>Um talk VIP com grandes influenciadores do agro. Os nomes saem em breve. Exclusivo do VIP Ranch.</p></div></div>
+<div class="row"><div class="k">03</div><div class="v"><h4>Encontro com os peões brasileiros</h4><p>Um momento exclusivo com os brasileiros que fazem história na PBR.</p></div></div>
+<div class="row"><div class="k">04</div><div class="v"><h4>Welcome Happy Hour</h4><p>A noite de boas-vindas para o grupo se conhecer e brindar a viagem.</p></div></div>
+</div>
+<p class="lead" style="margin-top:30px"><b style="font-weight:900;text-transform:uppercase">Negócio também se faz na arquibancada.</b> O grupo brasileiro senta junto nas quatro noites. Produtor, sucessor e gente do agro, lado a lado, com a equipe FarmConnection perto o tempo todo.</p>
+</div></section>
+
+<section class="bone" id="duvidas"><div class="wrap">
+<span class="kick">Viagem PBR 2027 / Dúvidas</span>
+<h2>Quer ir para a PBR, <em>mas ainda tem dúvida?</em></h2>
+<div class="faq">
+<details open><summary><span class="k">01</span><span class="q">Quando é a viagem?</span></summary><p>De 18 a 25 de maio de 2027. As Finais são de 20 a 23 de maio, em Glendale, no Arizona.</p></details>
+<details><summary><span class="k">02</span><span class="q">Preciso falar inglês?</span></summary><p>Não. A equipe FarmConnection é bilíngue e fica com o grupo no destino. Com o voo do grupo, tem tradutor também no check-in, na imigração e nas conexões.</p></details>
+<details><summary><span class="k">03</span><span class="q">Preciso de visto?</span></summary><p>Sim. Para entrar nos EUA você precisa de visto americano válido. Confira a validade antes de reservar.</p></details>
+<details><summary><span class="k">04</span><span class="q">Posso ir sem o voo do grupo?</span></summary><p>Pode. Na experiência Arena, você organiza o seu voo e encontra o grupo em Glendale.</p></details>
+<details><summary><span class="k">05</span><span class="q">Onde vou ficar?</span></summary><p>7 noites no Renaissance Phoenix Glendale (ou similar), a cerca de 5 minutos a pé da arena.</p></details>
+<details><summary><span class="k">06</span><span class="q">Posso levar crianças?</span></summary><p>As condições para crianças são sob consulta. Fale com a equipe.</p></details>
+<details><summary><span class="k">07</span><span class="q">O cadastro me compromete?</span></summary><p>Não. Ele só registra o seu interesse. A equipe chama você no WhatsApp para tirar dúvidas.</p></details>
+</div>
+</div></section>
+
+<section class="grit" id="participar"><div class="wrap">
+<span class="kick">Serviço</span>
+<h2>Como <em>participar.</em></h2>
+<dl class="serv">
+<div><dt>O evento</dt><dd>PBR World Finals 2027, de 20 a 23 de maio, na Desert Diamond Arena, em Glendale, Arizona (EUA).</dd></div>
+<div><dt>A viagem</dt><dd>18 a 25 de maio de 2027. Voo do grupo: GRU → Phoenix → GRU.</dd></div>
+<div><dt>Experiências</dt><dd>Arena, Arena + Aéreo e VIP Ranch.</dd></div>
+<div><dt>Inscrição</dt><dd>Na página da Viagem PBR 2027, no link da bio da FarmConnection. Toque em <b>Quero fazer parte</b>.</dd></div>
+<div><dt>Dúvidas</dt><dd>Mande uma mensagem no direct da FarmConnection.</dd></div>
+</dl>
+<p class="note">As fotos deste site são da Final Mundial da PBR 2026, em Fort Worth, Texas, e servem de ilustração. Hotel, setores, voos, convidados, nomes e formato do encontro com os peões e programação VIP ainda vão ser confirmados.</p>
+</div></section>
+</main>
+
+<footer><div class="wrap"><svg class="pbr" role="img" aria-label="PBR" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"  viewBox="0 0 416.574 63.04">
+<defs>
+<clipPath id="clip-0">
+<path clip-rule="nonzero" d="M 2.914062 0 L 136 0 L 136 62.09375 L 2.914062 62.09375 Z M 2.914062 0 "/>
+</clipPath>
+<clipPath id="clip-1">
+<path clip-rule="nonzero" d="M 141 0 L 275 0 L 275 62.09375 L 141 62.09375 Z M 141 0 "/>
+</clipPath>
+<clipPath id="clip-2">
+<path clip-rule="nonzero" d="M 280 0 L 413.238281 0 L 413.238281 62.09375 L 280 62.09375 Z M 280 0 "/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip-0)">
+<path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 94.671875 14.9375 L 55.414062 14.9375 L 50.066406 31.554688 L 89.324219 31.554688 Z M 2.914062 62.09375 C 2.914062 62.09375 16.308594 16.304688 18.195312 11.777344 C 21.886719 2.9375 8.222656 0.046875 8.222656 0.046875 L 121.550781 0.046875 C 129.726562 0.0507812 137.074219 -0.96875 135.066406 6.28125 C 133.0625 13.542969 128.933594 27.761719 127.355469 32.242188 C 125.050781 38.789062 119.25 42.292969 107.222656 42.292969 L 46.710938 42.292969 C 46.710938 42.292969 45.027344 46.746094 44.25 49.539062 C 42.796875 54.757812 55.9375 62.09375 55.9375 62.09375 Z M 2.914062 62.09375 "/>
+</g>
+<g clip-path="url(#clip-1)">
+<path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 226.691406 36.457031 L 187.421875 36.457031 L 184 47.535156 L 223.265625 47.535156 Z M 233.394531 14.9375 L 194.125 14.9375 L 190.695312 26.007812 L 229.957031 26.007812 Z M 141.628906 62.09375 C 141.628906 62.09375 155.015625 16.300781 156.921875 11.769531 C 160.601562 2.9375 146.945312 0.0507812 146.945312 0.0507812 L 260.273438 0.0507812 C 268.441406 0.0507812 275.804688 -0.96875 273.792969 6.28125 C 271.792969 13.542969 270.835938 16.96875 269.257812 21.457031 C 266.949219 28 259.191406 30.382812 251.910156 30.699219 C 261.28125 32.214844 265.539062 35.222656 263.808594 40.347656 C 262.515625 44.164062 260.792969 49.382812 259.9375 52.605469 C 258.3125 58.683594 251.5625 62.09375 238 62.09375 Z M 141.628906 62.09375 "/>
+</g>
+<g clip-path="url(#clip-2)">
+<path fill-rule="nonzero" fill="currentColor" fill-opacity="1" d="M 399.386719 0.0507812 L 286.058594 0.0507812 C 286.058594 0.0507812 299.722656 2.9375 296.03125 11.769531 C 294.128906 16.304688 280.742188 62.09375 280.742188 62.09375 L 291.765625 62.082031 C 291.800781 61.789062 293.496094 48.496094 302.90625 38.007812 C 308.136719 32.179688 312.621094 26.476562 318.1875 24.339844 C 322.1875 22.804688 327.296875 24.019531 330.304688 22.894531 C 336.503906 19.042969 340.902344 17.980469 340.902344 17.980469 C 340.902344 17.980469 341.089844 13.261719 346.441406 12.707031 C 350.082031 12.328125 355.472656 10.835938 359.085938 9.433594 C 360.867188 8.742188 362.410156 7.703125 362.714844 7.558594 C 365.210938 6.367188 365.394531 9.667969 364.261719 10.652344 C 362.199219 12.445312 351.308594 17.949219 350.753906 17.902344 C 350.753906 17.902344 356.195312 19.671875 365.628906 18.507812 C 366.816406 18.367188 369.1875 17.386719 370.410156 16.648438 C 371.945312 15.726562 373.027344 16.597656 372.949219 17.617188 C 372.648438 21.46875 360.933594 24.566406 360.933594 24.566406 C 360.933594 24.566406 363.171875 26.515625 364.054688 27.742188 C 364.941406 28.96875 364.371094 29.585938 365.484375 31.21875 C 366.597656 32.863281 368.925781 35.519531 370.65625 37.453125 C 372.402344 39.386719 372.464844 39.84375 373.351562 40.828125 C 374.234375 41.800781 375.789062 42.738281 376.5 43.710938 C 377.195312 44.671875 376.890625 45.382812 376.347656 46.59375 C 375.789062 47.796875 374.890625 48.265625 374.890625 48.265625 C 374.890625 48.265625 374.675781 49.351562 374.097656 49.972656 C 373.527344 50.605469 373.285156 50.238281 372.820312 50.65625 C 372.363281 51.085938 372.210938 52.804688 370.152344 52.550781 C 368.089844 52.285156 366.066406 50.703125 364.207031 50.402344 C 362.335938 50.109375 359.515625 52.792969 356.9375 53.511719 C 354.34375 54.234375 351.851562 53.476562 350.839844 53.019531 C 349.816406 52.550781 349.261719 52.234375 349.261719 52.234375 C 349.261719 52.234375 347.390625 51.25 348.023438 54.929688 C 348.585938 58.273438 351.066406 61.457031 351.511719 62.003906 L 394.902344 61.953125 L 384.621094 42.292969 L 385.066406 42.292969 C 397.085938 42.292969 402.878906 38.789062 405.1875 32.242188 C 406.757812 27.761719 410.894531 13.542969 412.90625 6.277344 C 414.910156 -0.972656 407.566406 0.0507812 399.386719 0.0507812 "/>
+</g>
+</svg>
+<span class="x">×</span><img class="fc" src="assets/farm-connection.webp" alt="Farm Connection" width="799" height="161"><p>PBR World Finals 2027 × FarmConnection. Viagem organizada pela FarmConnection.</p></div></footer>
+</body></html>
